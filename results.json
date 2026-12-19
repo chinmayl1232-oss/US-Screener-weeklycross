@@ -1,1 +1,241 @@
-{"updated":"never","universe":"S&P 500","count":0,"results":[]}
+{
+ "updated": "2026-12-19 12:06 UTC",
+ "universe": "S&P 500",
+ "count": 26,
+ "results": [
+  {
+   "ticker": "CSCO",
+   "name": "Cisco",
+   "price": 130.97,
+   "ema10": 110.0,
+   "ema20": 108.11,
+   "ema40": 103.17,
+   "weeks_since_cross": 0
+  },
+  {
+   "ticker": "FFIV",
+   "name": "F5, Inc.",
+   "price": 453.9,
+   "ema10": 387.21,
+   "ema20": 386.29,
+   "ema40": 371.84,
+   "weeks_since_cross": 0
+  },
+  {
+   "ticker": "GNRC",
+   "name": "Generac",
+   "price": 232.65,
+   "ema10": 210.35,
+   "ema20": 209.61,
+   "ema40": 208.28,
+   "weeks_since_cross": 0
+  },
+  {
+   "ticker": "MPWR",
+   "name": "Monolithic Power Systems",
+   "price": 1537.67,
+   "ema10": 1334.14,
+   "ema20": 1317.96,
+   "ema40": 1280.59,
+   "weeks_since_cross": 0
+  },
+  {
+   "ticker": "NTAP",
+   "name": "NetApp",
+   "price": 198.07,
+   "ema10": 182.86,
+   "ema20": 181.81,
+   "ema40": 168.08,
+   "weeks_since_cross": 0
+  },
+  {
+   "ticker": "OKE",
+   "name": "Oneok",
+   "price": 89.74,
+   "ema10": 89.36,
+   "ema20": 89.33,
+   "ema40": 87.39,
+   "weeks_since_cross": 0
+  },
+  {
+   "ticker": "GE",
+   "name": "GE Aerospace",
+   "price": 339.44,
+   "ema10": 328.69,
+   "ema20": 327.1,
+   "ema40": 321.77,
+   "weeks_since_cross": 1
+  },
+  {
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "price": 712.46,
+   "ema10": 653.61,
+   "ema20": 644.35,
+   "ema40": 638.05,
+   "weeks_since_cross": 1
+  },
+  {
+   "ticker": "CVNA",
+   "name": "Carvana",
+   "price": 79.66,
+   "ema10": 71.92,
+   "ema20": 70.0,
+   "ema40": 69.2,
+   "weeks_since_cross": 2
+  },
+  {
+   "ticker": "FTNT",
+   "name": "Fortinet",
+   "price": 189.82,
+   "ema10": 161.49,
+   "ema20": 156.17,
+   "ema40": 143.16,
+   "weeks_since_cross": 2
+  },
+  {
+   "ticker": "GD",
+   "name": "General Dynamics",
+   "price": 367.42,
+   "ema10": 362.38,
+   "ema20": 359.48,
+   "ema40": 353.74,
+   "weeks_since_cross": 2
+  },
+  {
+   "ticker": "IBM",
+   "name": "IBM",
+   "price": 276.58,
+   "ema10": 255.4,
+   "ema20": 248.77,
+   "ema40": 248.13,
+   "weeks_since_cross": 2
+  },
+  {
+   "ticker": "RTX",
+   "name": "RTX Corporation",
+   "price": 201.7,
+   "ema10": 198.93,
+   "ema20": 197.2,
+   "ema40": 192.75,
+   "weeks_since_cross": 2
+  },
+  {
+   "ticker": "TKO",
+   "name": "TKO Group Holdings",
+   "price": 212.88,
+   "ema10": 197.04,
+   "ema20": 192.31,
+   "ema40": 190.05,
+   "weeks_since_cross": 2
+  },
+  {
+   "ticker": "CLX",
+   "name": "Clorox",
+   "price": 109.17,
+   "ema10": 104.21,
+   "ema20": 99.81,
+   "ema40": 99.28,
+   "weeks_since_cross": 3
+  },
+  {
+   "ticker": "DOC",
+   "name": "Healthpeak Properties",
+   "price": 20.27,
+   "ema10": 19.97,
+   "ema20": 19.79,
+   "ema40": 19.25,
+   "weeks_since_cross": 3
+  },
+  {
+   "ticker": "IR",
+   "name": "Ingersoll Rand",
+   "price": 83.48,
+   "ema10": 82.56,
+   "ema20": 81.13,
+   "ema40": 80.74,
+   "weeks_since_cross": 3
+  },
+  {
+   "ticker": "NXPI",
+   "name": "NXP Semiconductors",
+   "price": 273.59,
+   "ema10": 253.8,
+   "ema20": 249.81,
+   "ema40": 245.58,
+   "weeks_since_cross": 3
+  },
+  {
+   "ticker": "TEL",
+   "name": "TE Connectivity",
+   "price": 214.4,
+   "ema10": 211.47,
+   "ema20": 210.78,
+   "ema40": 209.58,
+   "weeks_since_cross": 3
+  },
+  {
+   "ticker": "TDY",
+   "name": "Teledyne Technologies",
+   "price": 665.99,
+   "ema10": 644.7,
+   "ema20": 637.39,
+   "ema40": 625.29,
+   "weeks_since_cross": 3
+  },
+  {
+   "ticker": "VTR",
+   "name": "Ventas",
+   "price": 89.71,
+   "ema10": 88.42,
+   "ema20": 87.99,
+   "ema40": 85.99,
+   "weeks_since_cross": 3
+  },
+  {
+   "ticker": "VMRK",
+   "name": "Vivmark Residential",
+   "price": 65.72,
+   "ema10": 64.71,
+   "ema20": 64.2,
+   "ema40": 63.63,
+   "weeks_since_cross": 3
+  },
+  {
+   "ticker": "ES",
+   "name": "Eversource Energy",
+   "price": 69.81,
+   "ema10": 69.34,
+   "ema20": 68.86,
+   "ema40": 68.15,
+   "weeks_since_cross": 4
+  },
+  {
+   "ticker": "NI",
+   "name": "NiSource",
+   "price": 42.67,
+   "ema10": 43.38,
+   "ema20": 43.32,
+   "ema40": 43.32,
+   "weeks_since_cross": 4
+  },
+  {
+   "ticker": "TSN",
+   "name": "Tyson Foods",
+   "price": 62.48,
+   "ema10": 60.43,
+   "ema20": 58.76,
+   "ema40": 57.95,
+   "weeks_since_cross": 4
+  },
+  {
+   "ticker": "VZ",
+   "name": "Verizon",
+   "price": 50.11,
+   "ema10": 47.39,
+   "ema20": 46.69,
+   "ema40": 45.65,
+   "weeks_since_cross": 4
+  }
+ ]
+}
