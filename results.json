@@ -1,240 +1,276 @@
 {
- "updated": "2026-12-19 12:06 UTC",
+ "updated": "2026-12-26 12:26 UTC",
  "universe": "S&P 500",
- "count": 26,
+ "count": 30,
  "results": [
+  {
+   "ticker": "AEP",
+   "name": "American Electric Power",
+   "price": 126.73,
+   "ema10": 125.6,
+   "ema20": 125.48,
+   "ema40": 124.31,
+   "weeks_since_cross": 0
+  },
+  {
+   "ticker": "CASY",
+   "name": "Casey's",
+   "price": 783.73,
+   "ema10": 731.93,
+   "ema20": 726.63,
+   "ema40": 716.14,
+   "weeks_since_cross": 0
+  },
+  {
+   "ticker": "EQIX",
+   "name": "Equinix",
+   "price": 1072.96,
+   "ema10": 1022.11,
+   "ema20": 1017.56,
+   "ema40": 997.36,
+   "weeks_since_cross": 0
+  },
+  {
+   "ticker": "ESS",
+   "name": "Essex Property Trust",
+   "price": 282.1,
+   "ema10": 274.31,
+   "ema20": 273.76,
+   "ema40": 270.8,
+   "weeks_since_cross": 0
+  },
+  {
+   "ticker": "FDX",
+   "name": "FedEx",
+   "price": 311.5,
+   "ema10": 308.03,
+   "ema20": 307.69,
+   "ema40": 299.31,
+   "weeks_since_cross": 0
+  },
+  {
+   "ticker": "WMB",
+   "name": "Williams Companies",
+   "price": 74.81,
+   "ema10": 70.57,
+   "ema20": 70.43,
+   "ema40": 69.54,
+   "weeks_since_cross": 0
+  },
   {
    "ticker": "CSCO",
    "name": "Cisco",
-   "price": 130.97,
-   "ema10": 110.0,
-   "ema20": 108.11,
-   "ema40": 103.17,
-   "weeks_since_cross": 0
+   "price": 133.23,
+   "ema10": 114.23,
+   "ema20": 110.51,
+   "ema40": 104.64,
+   "weeks_since_cross": 1
   },
   {
    "ticker": "FFIV",
    "name": "F5, Inc.",
-   "price": 453.9,
-   "ema10": 387.21,
-   "ema20": 386.29,
-   "ema40": 371.84,
-   "weeks_since_cross": 0
+   "price": 450.1,
+   "ema10": 398.64,
+   "ema20": 392.36,
+   "ema40": 375.66,
+   "weeks_since_cross": 1
   },
   {
    "ticker": "GNRC",
    "name": "Generac",
-   "price": 232.65,
-   "ema10": 210.35,
-   "ema20": 209.61,
-   "ema40": 208.28,
-   "weeks_since_cross": 0
+   "price": 239.55,
+   "ema10": 215.66,
+   "ema20": 212.47,
+   "ema40": 209.8,
+   "weeks_since_cross": 1
   },
   {
    "ticker": "MPWR",
    "name": "Monolithic Power Systems",
-   "price": 1537.67,
-   "ema10": 1334.14,
-   "ema20": 1317.96,
-   "ema40": 1280.59,
-   "weeks_since_cross": 0
+   "price": 1435.27,
+   "ema10": 1352.53,
+   "ema20": 1329.14,
+   "ema40": 1288.13,
+   "weeks_since_cross": 1
   },
   {
    "ticker": "NTAP",
    "name": "NetApp",
-   "price": 198.07,
-   "ema10": 182.86,
-   "ema20": 181.81,
-   "ema40": 168.08,
-   "weeks_since_cross": 0
+   "price": 206.18,
+   "ema10": 187.1,
+   "ema20": 184.13,
+   "ema40": 169.94,
+   "weeks_since_cross": 1
   },
   {
    "ticker": "OKE",
    "name": "Oneok",
-   "price": 89.74,
-   "ema10": 89.36,
-   "ema20": 89.33,
-   "ema40": 87.39,
-   "weeks_since_cross": 0
+   "price": 94.9,
+   "ema10": 90.37,
+   "ema20": 89.86,
+   "ema40": 87.76,
+   "weeks_since_cross": 1
   },
   {
    "ticker": "GE",
    "name": "GE Aerospace",
-   "price": 339.44,
-   "ema10": 328.69,
-   "ema20": 327.1,
-   "ema40": 321.77,
-   "weeks_since_cross": 1
+   "price": 360.12,
+   "ema10": 334.4,
+   "ema20": 330.24,
+   "ema40": 323.64,
+   "weeks_since_cross": 2
+  },
+  {
+   "ticker": "HON",
+   "name": "Honeywell Technologies",
+   "price": 234.48,
+   "ema10": 225.39,
+   "ema20": 223.47,
+   "ema40": 223.13,
+   "weeks_since_cross": 2
   },
   {
    "ticker": "META",
    "name": "Meta Platforms",
-   "price": 712.46,
-   "ema10": 653.61,
-   "ema20": 644.35,
-   "ema40": 638.05,
-   "weeks_since_cross": 1
+   "price": 736.89,
+   "ema10": 668.75,
+   "ema20": 653.16,
+   "ema40": 642.87,
+   "weeks_since_cross": 2
+  },
+  {
+   "ticker": "UDR",
+   "name": "UDR, Inc.",
+   "price": 38.71,
+   "ema10": 36.63,
+   "ema20": 36.25,
+   "ema40": 36.13,
+   "weeks_since_cross": 2
   },
   {
    "ticker": "CVNA",
    "name": "Carvana",
-   "price": 79.66,
-   "ema10": 71.92,
-   "ema20": 70.0,
-   "ema40": 69.2,
-   "weeks_since_cross": 2
+   "price": 80.65,
+   "ema10": 73.51,
+   "ema20": 71.01,
+   "ema40": 69.75,
+   "weeks_since_cross": 3
   },
   {
    "ticker": "FTNT",
    "name": "Fortinet",
-   "price": 189.82,
-   "ema10": 161.49,
-   "ema20": 156.17,
-   "ema40": 143.16,
-   "weeks_since_cross": 2
+   "price": 202.14,
+   "ema10": 168.88,
+   "ema20": 160.55,
+   "ema40": 146.04,
+   "weeks_since_cross": 3
   },
   {
    "ticker": "GD",
    "name": "General Dynamics",
-   "price": 367.42,
-   "ema10": 362.38,
-   "ema20": 359.48,
-   "ema40": 353.74,
-   "weeks_since_cross": 2
+   "price": 381.32,
+   "ema10": 365.83,
+   "ema20": 361.56,
+   "ema40": 355.09,
+   "weeks_since_cross": 3
   },
   {
    "ticker": "IBM",
    "name": "IBM",
-   "price": 276.58,
-   "ema10": 255.4,
-   "ema20": 248.77,
-   "ema40": 248.13,
-   "weeks_since_cross": 2
+   "price": 284.53,
+   "ema10": 260.69,
+   "ema20": 252.18,
+   "ema40": 249.9,
+   "weeks_since_cross": 3
   },
   {
    "ticker": "RTX",
    "name": "RTX Corporation",
-   "price": 201.7,
-   "ema10": 198.93,
-   "ema20": 197.2,
-   "ema40": 192.75,
-   "weeks_since_cross": 2
+   "price": 211.38,
+   "ema10": 201.19,
+   "ema20": 198.55,
+   "ema40": 193.66,
+   "weeks_since_cross": 3
   },
   {
    "ticker": "TKO",
    "name": "TKO Group Holdings",
-   "price": 212.88,
-   "ema10": 197.04,
-   "ema20": 192.31,
-   "ema40": 190.05,
-   "weeks_since_cross": 2
+   "price": 227.05,
+   "ema10": 202.5,
+   "ema20": 195.62,
+   "ema40": 191.86,
+   "weeks_since_cross": 3
   },
   {
    "ticker": "CLX",
    "name": "Clorox",
-   "price": 109.17,
-   "ema10": 104.21,
-   "ema20": 99.81,
-   "ema40": 99.28,
-   "weeks_since_cross": 3
+   "price": 105.84,
+   "ema10": 104.5,
+   "ema20": 100.39,
+   "ema40": 99.6,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "DOC",
    "name": "Healthpeak Properties",
-   "price": 20.27,
-   "ema10": 19.97,
-   "ema20": 19.79,
-   "ema40": 19.25,
-   "weeks_since_cross": 3
+   "price": 20.99,
+   "ema10": 20.15,
+   "ema20": 19.91,
+   "ema40": 19.33,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "IR",
    "name": "Ingersoll Rand",
-   "price": 83.48,
-   "ema10": 82.56,
-   "ema20": 81.13,
-   "ema40": 80.74,
-   "weeks_since_cross": 3
+   "price": 85.41,
+   "ema10": 83.08,
+   "ema20": 81.54,
+   "ema40": 80.97,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "NXPI",
    "name": "NXP Semiconductors",
-   "price": 273.59,
-   "ema10": 253.8,
-   "ema20": 249.81,
-   "ema40": 245.58,
-   "weeks_since_cross": 3
+   "price": 267.52,
+   "ema10": 256.29,
+   "ema20": 251.5,
+   "ema40": 246.65,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "TEL",
    "name": "TE Connectivity",
-   "price": 214.4,
-   "ema10": 211.47,
-   "ema20": 210.78,
-   "ema40": 209.58,
-   "weeks_since_cross": 3
+   "price": 220.36,
+   "ema10": 213.09,
+   "ema20": 211.69,
+   "ema40": 210.1,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "TDY",
    "name": "Teledyne Technologies",
-   "price": 665.99,
-   "ema10": 644.7,
-   "ema20": 637.39,
-   "ema40": 625.29,
-   "weeks_since_cross": 3
+   "price": 667.25,
+   "ema10": 648.8,
+   "ema20": 640.23,
+   "ema40": 627.33,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "VTR",
    "name": "Ventas",
-   "price": 89.71,
-   "ema10": 88.42,
-   "ema20": 87.99,
-   "ema40": 85.99,
-   "weeks_since_cross": 3
+   "price": 93.13,
+   "ema10": 89.28,
+   "ema20": 88.48,
+   "ema40": 86.34,
+   "weeks_since_cross": 4
   },
   {
    "ticker": "VMRK",
    "name": "Vivmark Residential",
-   "price": 65.72,
-   "ema10": 64.71,
-   "ema20": 64.2,
-   "ema40": 63.63,
-   "weeks_since_cross": 3
-  },
-  {
-   "ticker": "ES",
-   "name": "Eversource Energy",
-   "price": 69.81,
-   "ema10": 69.34,
-   "ema20": 68.86,
-   "ema40": 68.15,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "NI",
-   "name": "NiSource",
-   "price": 42.67,
-   "ema10": 43.38,
-   "ema20": 43.32,
-   "ema40": 43.32,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "TSN",
-   "name": "Tyson Foods",
-   "price": 62.48,
-   "ema10": 60.43,
-   "ema20": 58.76,
-   "ema40": 57.95,
-   "weeks_since_cross": 4
-  },
-  {
-   "ticker": "VZ",
-   "name": "Verizon",
-   "price": 50.11,
-   "ema10": 47.39,
-   "ema20": 46.69,
-   "ema40": 45.65,
+   "price": 68.72,
+   "ema10": 65.44,
+   "ema20": 64.63,
+   "ema40": 63.88,
    "weeks_since_cross": 4
   }
  ]
